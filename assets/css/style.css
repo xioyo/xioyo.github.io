@@ -350,9 +350,14 @@ section {
   transition: 0.3s;
 }
 
-.dot.active,
-.dot:hover {
+.dot.active {
   background-color: white;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dot:hover {
+    background-color: white;
+  }
 }
 
 /* ==================== ABOUT ==================== */
@@ -599,7 +604,7 @@ section {
     width: 250px;
     height: 150px;
   }
-  
+
   .contact-container {
     padding: 70px;
     width: 350px;

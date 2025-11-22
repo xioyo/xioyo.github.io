@@ -108,3 +108,5 @@ setInterval(nextSlide, 5000);
 
 // Initialize first slide
 showSlide(slideIndex);
+
+document.getElementById("year").textContent = new Date().getFullYear();
